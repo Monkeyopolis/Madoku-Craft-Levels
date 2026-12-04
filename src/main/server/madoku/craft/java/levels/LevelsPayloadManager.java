@@ -9,8 +9,8 @@ public final class LevelsPayloadManager {
 	private LevelsPayloadManager() { }
 
 	public static void initialize() {
-		PayloadTypeRegistry.clientboundPlay().register(LevelsPayloadAPIManager.Payload.TYPE, LevelsPayloadAPIManager.Payload.CODEC);
-		PayloadTypeRegistry.serverboundPlay().register(LevelsPayloadAPIManager.LevelUpPayload.TYPE, LevelsPayloadAPIManager.LevelUpPayload.CODEC);
+		PayloadTypeRegistry.playS2C().register(LevelsPayloadAPIManager.Payload.TYPE, LevelsPayloadAPIManager.Payload.CODEC);
+		PayloadTypeRegistry.playC2S().register(LevelsPayloadAPIManager.LevelUpPayload.TYPE, LevelsPayloadAPIManager.LevelUpPayload.CODEC);
 		ServerPlayNetworking.registerGlobalReceiver(LevelsPayloadAPIManager.LevelUpPayload.TYPE, (payload, context) ->
 			MadokuLevelsManager.handleLevelUpRequest(context.player(), payload.statId()));
 	}
