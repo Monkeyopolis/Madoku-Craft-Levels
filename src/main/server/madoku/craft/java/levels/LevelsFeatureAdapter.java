@@ -1,0 +1,15 @@
+package madoku.craft.java.levels;
+
+import net.minecraft.server.level.ServerPlayer;
+
+/** Optional bridge for Attributes and Pets integrations used by Levels. */
+public interface LevelsFeatureAdapter {
+	default boolean useAttributesContainer() { return false; }
+	default boolean isHungerEnabled() { return false; }
+	default boolean isLuckEnabled() { return false; }
+	default boolean isOxygenEnabled() { return false; }
+	default void handleMaximumHungerChanged(ServerPlayer player) { }
+	default void restoreJoinHunger(ServerPlayer player) { }
+	default void handleMaximumOxygenChanged(ServerPlayer player) { }
+	default void restoreJoinHealth(ServerPlayer player) { }
+}
