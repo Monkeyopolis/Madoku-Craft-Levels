@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "madoku-craft-levels",
+	"version": "${version}",
+	"name": "Madoku Craft: Levels",
+	"description": "The Levels module for Madoku Craft.",
+	"authors": [
+		"Monkeyopolis"
+	],
+	"contact": {
+		"sources": "https://github.com/Monkeyopolis/Madoku-Craft-Levels"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/madoku-craft-levels/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"madoku.craft.levels.MadokuCraftLevels"
+		],
+		"client": [
+			"madoku.craft.levels.client.MadokuCraftLevelsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": "${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "${fabric_api_version}",
+		"madoku-craft-core": "${core_version}"
+	}
+}
